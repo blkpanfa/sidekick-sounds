@@ -1,0 +1,3875 @@
+{
+ "name": "Sidekick Sounds",
+ "version": 1,
+ "license": "CC0 1.0 Universal (public domain dedication) \u2014 every file",
+ "note": "Single takes cut from the original recordings, kept at their original sample rate and 24-bit, lossless FLAC. Nothing else processed (a 2 ms fade in, a 25 ms fade out at the cut).",
+ "sets": [
+  "gun/automatic",
+  "gun/pistol",
+  "gun/revolver",
+  "gun/rifle",
+  "gun/shotgun",
+  "sword/chop",
+  "sword/clash",
+  "sword/flyby",
+  "sword/hero",
+  "sword/shing"
+ ],
+ "files": [
+  {
+   "path": "sword/chop/axe-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.595,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.31,
+   "sha256": "1e5e1a6a955e58b2b0561016f5d9d8918a7ac59064d3fe5644edcb900e9c92c1",
+   "weapon": "axe-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/axe-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 0.38,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.11,
+   "sha256": "8356a27cbd9769fa330d3c5b02c797ffbda01d8f74cc41057ce05fb79c056ac0",
+   "weapon": "axe-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/axe-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.42,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "83f6293186823bf2f54c69899186abe00b1cd8f7c1f0a78e7ab1fc2812763bf6",
+   "weapon": "axe-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/axe-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 0.435,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.11,
+   "sha256": "2b07bfc778c3ac255a42b507778c55634d9fb99de88e9fe709a6f82e095e845d",
+   "weapon": "axe-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/axe-swing-5.flac",
+   "set": "sword/chop",
+   "seconds": 0.335,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "e7b066ebce35f5d480fe9b3d090886eef628f510d00cd6bf7683375b0673066c",
+   "weapon": "axe-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/dagger-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.6,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.47,
+   "sha256": "7dfe397074ab80532f5fd46d210e965f6d89e746eba7cba73b73ad73543b560f",
+   "weapon": "dagger-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/dagger-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 0.69,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "e6ddf1bee2c0aa231bebaa34d3b4707a9a1abbc8badd3149878a37eeda93b4b2",
+   "weapon": "dagger-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/dagger-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.16,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "c6c4adb95dd7ab258009705ae60efe188ee39d0f1c654f448695f4f5645049a0",
+   "weapon": "dagger-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/dagger-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 0.19,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "0ea48a0a92790bd5dab81aa91ca484ddf7e16cb70d5120dbad2f20115b9f23f0",
+   "weapon": "dagger-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/katana-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.23,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.09,
+   "sha256": "d628d3b91c34cd6ad686ed135d6df2a6dfe81e48b895378164b787c104aca04e",
+   "weapon": "katana-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/katana-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 0.17,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "e67086f8e8df7295e8d301b6ebcec843227ee345fb9045e4b4d44f545822df3a",
+   "weapon": "katana-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/katana-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.195,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "0f3db6b756ec1d7aff4304998e8ed8c240737a48c98ac40aed0f51615049b34e",
+   "weapon": "katana-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/katana-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 0.165,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "d13f394b2a9ff2499d51e1a21c94c08b585c7375166e0b9ab1197ab5abf7f356",
+   "weapon": "katana-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/katana-swing-5.flac",
+   "set": "sword/chop",
+   "seconds": 0.355,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.21,
+   "sha256": "d7b2183cdff66e27e7549425c21948a3871e2f3e2499f9995bcb1e7576c3dc59",
+   "weapon": "katana-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/sabre-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.59,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.47,
+   "sha256": "7488f9393857311f251fe76e8320481ea840b46359773f70c897055676e3a042",
+   "weapon": "sabre-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/sabre-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 1.045,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.11,
+   "sha256": "e07a7a1bdd968ff6756c58368e9882c952a635c0c3c6e6bfea40c4e1cb55e385",
+   "weapon": "sabre-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/sabre-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.82,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "3839a0b9fb6342339f2cdc288b64782aa3c1dc986c4a7587d10bb402cda5c8e6",
+   "weapon": "sabre-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/sabre-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 1.2,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.59,
+   "sha256": "1809983b1230e37a7f126b406a355f796b0aa734b7402b1151a0dbae946d47f5",
+   "weapon": "sabre-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/seax-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.205,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.09,
+   "sha256": "640134d09102775513b7624d11c28ab01a68d8c55717a2e5f99f916d6adaf4c2",
+   "weapon": "seax-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/seax-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 0.22,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.11,
+   "sha256": "ba6ef77b5767db451659b255136539e7191c8857848929d568cadec80792f831",
+   "weapon": "seax-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/seax-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.27,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "2319ef401b811da09c7715dd94a8727c941627bf6a6abf440abb44616da1a5e0",
+   "weapon": "seax-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/seax-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 0.165,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "0d1d0868022cc33b21db913cf90f2faf9025eee578de42e5d219968fa7e959bf",
+   "weapon": "seax-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/seax-swing-5.flac",
+   "set": "sword/chop",
+   "seconds": 0.2,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "c1c7097ed34d12b2ef4e1bb74acdbce8d94b45c1b7cb8c9b6b1c3166f01a919e",
+   "weapon": "seax-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/spear-swing-1.flac",
+   "set": "sword/chop",
+   "seconds": 0.165,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.09,
+   "sha256": "b44399e7b309196d70935c3cf5b4013cfb625ff04175bf809fbee1e47332c13b",
+   "weapon": "spear-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/spear-swing-2.flac",
+   "set": "sword/chop",
+   "seconds": 0.12,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "15e2bf86aa3959dc8e013a0aec3a9ee4bb76ed3c29456ccc2be81a52cb7980b2",
+   "weapon": "spear-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/spear-swing-3.flac",
+   "set": "sword/chop",
+   "seconds": 0.155,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "c88fff26eb6cce03ae1d25e97804b459c2bda60f40d6d867b630847502117848",
+   "weapon": "spear-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/spear-swing-4.flac",
+   "set": "sword/chop",
+   "seconds": 0.15,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "b813ff74207d1493ef0b385b4c1115eb4adeb9de7a1caea5783556d04854d88e",
+   "weapon": "spear-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/chop/spear-swing-5.flac",
+   "set": "sword/chop",
+   "seconds": 0.135,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "9423e7db591ea102191f0b3d7fb25a2b4e69b58aadf4b1d882927946679de186",
+   "weapon": "spear-swing",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/clash/axe-katana-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.24,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "5c2c36f8d6d2e257e54733cd78d5e8b68cbe50a7327643d88ae49a5e6f6f00b9",
+   "weapon": "axe-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/axe-katana-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.225,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "223e0e934c3a5e0aed938879860e6ea7b31ad8b95de80121b84f10ff7b23a2cd",
+   "weapon": "axe-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/axe-katana-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.235,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "aaa6684f1b76026de12bb48ed92bdf6915c9a075bde7904993c6a5da8425b6dd",
+   "weapon": "axe-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/axe-katana-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.195,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "123d0e627b6b5ba4d989753d67d4b842f87356f7e4fae6ca0af36a57e0160fbc",
+   "weapon": "axe-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/norse-sword-katana-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.23,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "08e0c4c73b0e5bf0c642c6e617b6455dd311da631073f47310b956c53f2679d7",
+   "weapon": "norse-sword-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/norse-sword-katana-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.23,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "a52174a063d8f1af31ac23898d2bc60b2ae7a4a406960c5f781bc62e541ecd38",
+   "weapon": "norse-sword-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/norse-sword-katana-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.395,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "ea1137c6f3ca096c013e2328216b1b87f087220ce2e74f4ba7f1f47874357b2c",
+   "weapon": "norse-sword-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/norse-sword-katana-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.235,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "7eeb64282d7755d7f81fb9e7875fcc093b775d29558db52d08a933168a39cecc",
+   "weapon": "norse-sword-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/sabre-katana-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.225,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "c0867076067e213b2974f2cdfc653716b5f66de7e2f490f0d1f657adb6325d8d",
+   "weapon": "sabre-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/sabre-katana-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.21,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "e892958ce7b1944fd5a58c6185278a4be1a8038f011e77196c0612d1d91da9af",
+   "weapon": "sabre-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/sabre-katana-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.205,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "bbc859a7f41758ddbb72cb58cfc88cc6bd3bde391c9b5f554b0e17015ae1f474",
+   "weapon": "sabre-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/sabre-katana-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.2,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "75a393901be6e744431e175c8ec2f5940cd55d477901382624ac535aa1962c87",
+   "weapon": "sabre-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-katana-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.23,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "650c7b6812f9f68fcc0dfb28f7b31f1db7538538a544701deac14d0a9d46d06b",
+   "weapon": "seax-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-katana-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.3,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "91cd25b0aba2798cc817295c6499a0c8286943cf71f83c7c500922db8534e2cc",
+   "weapon": "seax-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-katana-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.655,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "3e57d9e69a181bbcaa22eb68f6abd2258b66a3acf29eb5aba253f79a668b17c7",
+   "weapon": "seax-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-katana-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.24,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "19ea84cd2f37b1b98cb790fe34e6f20e93e26b51bbccb651787505a736a5d895",
+   "weapon": "seax-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-norse-sword-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.24,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "874eb25aef9e594d3aa1907b1aa7545944b665b64de3d8dffb3404a3a2c11d17",
+   "weapon": "seax-norse-sword",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-norse-sword-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.26,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "f0c104742091ed07b468c9b414682cf7c78fa8dc33ac9a894af03cc159ac5a9e",
+   "weapon": "seax-norse-sword",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-norse-sword-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.245,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "034fee115aeb6733c82a9db13278da3ec1b2274c75d965c27e33c47693b451a8",
+   "weapon": "seax-norse-sword",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/seax-norse-sword-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.26,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "073a0b1cae84266cb72504866a1c539c47935dd4050264341ea62434b223a8d7",
+   "weapon": "seax-norse-sword",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/spear-katana-1.flac",
+   "set": "sword/clash",
+   "seconds": 0.29,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "861d87479bee1a68e9282258beefa56a4cae9316afc033b43c0f761250469560",
+   "weapon": "spear-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/spear-katana-2.flac",
+   "set": "sword/clash",
+   "seconds": 0.28,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "8803b28a3969177a415bc693fef0afbdeff6d2b1207fbe3c91c0d2b5e27e714a",
+   "weapon": "spear-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/spear-katana-3.flac",
+   "set": "sword/clash",
+   "seconds": 0.335,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "28b2d36f4e49acf71b082dafa744e14c5e5a6d65a7adee1b76bbf2161b39f31f",
+   "weapon": "spear-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/clash/spear-katana-4.flac",
+   "set": "sword/clash",
+   "seconds": 0.255,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "eeae030d5c149875526db2063bdcc0b55475b632ecbe725afd1a621c7d0b5b41",
+   "weapon": "spear-katana",
+   "source": {
+    "library": "Medieval Sound Effects \u2014 Weapon Impacts",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/node/146863"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-pass-1.flac",
+   "set": "sword/flyby",
+   "seconds": 0.505,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "b008a111515d3cbb77c82de2781bb62dfbf429137ec2b692c72953eabf13441f",
+   "weapon": "crossbow-bolt-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-pass-2.flac",
+   "set": "sword/flyby",
+   "seconds": 0.465,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "7e1bf62b7d663a8f9cb47f5a065559184929d46251811149cdefb0d9b9f43e87",
+   "weapon": "crossbow-bolt-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-pass-3.flac",
+   "set": "sword/flyby",
+   "seconds": 0.48,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "6ea60396d9f161bc731fa74ff77b06efddfaae8329f5af03d1a529a1476a2b23",
+   "weapon": "crossbow-bolt-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-passby-1.flac",
+   "set": "sword/flyby",
+   "seconds": 0.385,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "7d4d3a641adbdf42204b8efd90d4f21190cc7add4500468c521853b105aea39f",
+   "weapon": "crossbow-bolt-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-passby-2.flac",
+   "set": "sword/flyby",
+   "seconds": 0.4,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "8aea9f31d06708d3280c65639e03c87d59f10e1c27106b1d5a3815a1bff3e80c",
+   "weapon": "crossbow-bolt-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/crossbow-bolt-passby-3.flac",
+   "set": "sword/flyby",
+   "seconds": 0.535,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "edb5cc566d56fbfd9cd6cf02bfe149988255cf0f466f2615ff22a61d2166d297",
+   "weapon": "crossbow-bolt-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-arrow-passby-1.flac",
+   "set": "sword/flyby",
+   "seconds": 0.825,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "caf72addd21144a6154e6608eb1e6210c06c65966b254b430e77500e236043a7",
+   "weapon": "scythian-recurve-arrow-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-arrow-passby-2.flac",
+   "set": "sword/flyby",
+   "seconds": 1.915,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 1.77,
+   "sha256": "6e3ec95c989f0808e40c5e37110286ff88f1ecc30eaf840edf0adef6ddccd050",
+   "weapon": "scythian-recurve-arrow-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-heavy-arrow-pass-1.flac",
+   "set": "sword/flyby",
+   "seconds": 0.335,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.19,
+   "sha256": "77f7068a9acaf4d0f9ee806cfaeeb048a00d071b95e11f79954b607bc3a06a55",
+   "weapon": "scythian-recurve-heavy-arrow-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-heavy-arrow-pass-2.flac",
+   "set": "sword/flyby",
+   "seconds": 0.415,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.19,
+   "sha256": "b5fc913a90d3a19367bae4ef645fd6de74ebaea3413f2f569e7d958a64064463",
+   "weapon": "scythian-recurve-heavy-arrow-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-heavy-arrow-pass-3.flac",
+   "set": "sword/flyby",
+   "seconds": 0.455,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.21,
+   "sha256": "16ab12812878bf08296550a530388df0a759fdea9d4bc06de02131e33e6957e1",
+   "weapon": "scythian-recurve-heavy-arrow-pass",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/flyby/scythian-recurve-heavy-arrow-passby-1.flac",
+   "set": "sword/flyby",
+   "seconds": 2.85,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 1.23,
+   "sha256": "7ca3974cf3ba1e46439a4273a989e925b7ec7c53f68ba2cd8ff9bdffb4d3b3fa",
+   "weapon": "scythian-recurve-heavy-arrow-passby",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/dagger-draw-slow-1.flac",
+   "set": "sword/hero",
+   "seconds": 0.325,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.29,
+   "sha256": "1d818488938b917887e82e5b012eb836d6fcf24a759a6733ad1efa6dcb15155a",
+   "weapon": "dagger-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/dagger-draw-slow-2.flac",
+   "set": "sword/hero",
+   "seconds": 0.25,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.15,
+   "sha256": "0aa2baf1a418deaf152a3cab38aa0a9a4de3f85dc1b948692f0786f688b6f9d7",
+   "weapon": "dagger-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/katana-draw-slow-1.flac",
+   "set": "sword/hero",
+   "seconds": 1.905,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 1.27,
+   "sha256": "66addde17c159b3ab377648949248cb9700be0dfbc3e138d99301c646f726fba",
+   "weapon": "katana-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/katana-draw-slow-2.flac",
+   "set": "sword/hero",
+   "seconds": 1.515,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.39,
+   "sha256": "3944661863b4088aee3681a9d80cf090340de2222b59e827d93699a6f1b4d90e",
+   "weapon": "katana-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/sabre-draw-slow-1.flac",
+   "set": "sword/hero",
+   "seconds": 1.8,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.19,
+   "sha256": "a3000c6c208bfe8f2b38c1c7a2e84c970760a8189f3975bc3a244edaf0b091a1",
+   "weapon": "sabre-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/hero/sabre-draw-slow-2.flac",
+   "set": "sword/hero",
+   "seconds": 5.55,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 3.19,
+   "sha256": "cf37e8f6f2fafa681a60e2e8145c5369d11607bb806a3092b1430dc067dd6fee",
+   "weapon": "sabre-draw-slow",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/dagger-draw-fast-1.flac",
+   "set": "sword/shing",
+   "seconds": 0.31,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.15,
+   "sha256": "6786137c0fcc4654860e1cab51ca0a4620e285b23395bea39057c2fb6b1664d9",
+   "weapon": "dagger-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/dagger-draw-fast-2.flac",
+   "set": "sword/shing",
+   "seconds": 0.305,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.15,
+   "sha256": "81f2bdf68884c4df2ca319ad5110135dad3242f9e4241467dc171cf4782769e0",
+   "weapon": "dagger-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/dagger-draw-fast-3.flac",
+   "set": "sword/shing",
+   "seconds": 0.57,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.17,
+   "sha256": "9e6f53ad1f04d95938aeae435d58275984709957f9e20bcc6f0e00102d34c023",
+   "weapon": "dagger-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/katana-draw-fast-1.flac",
+   "set": "sword/shing",
+   "seconds": 0.54,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.27,
+   "sha256": "661d056953b6191ecabd9053512c494ecc497befab6be0799531f269df209273",
+   "weapon": "katana-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/katana-draw-fast-2.flac",
+   "set": "sword/shing",
+   "seconds": 0.425,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "2ee1575b61d893d991fb2f8141b72f464caaea0afdeb7e74a4a6a4cc30c44ed6",
+   "weapon": "katana-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/sabre-draw-fast-1.flac",
+   "set": "sword/shing",
+   "seconds": 1.11,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "21b02b78acfeacbe138f5da72b52292783f859eab557da293275f66a7721275a",
+   "weapon": "sabre-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/sabre-draw-fast-2.flac",
+   "set": "sword/shing",
+   "seconds": 0.67,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.47,
+   "sha256": "55bbb193f2bac2d7385904c158309f7691c6b381937d87b478a8a06b84bff12f",
+   "weapon": "sabre-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/sabre-draw-fast-3.flac",
+   "set": "sword/shing",
+   "seconds": 1.51,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.55,
+   "sha256": "6f29ddb4f45a91205e38675c918e54b38d4ad73ca25f1b902b6f6eca905559f9",
+   "weapon": "sabre-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/seax-draw-fast-1.flac",
+   "set": "sword/shing",
+   "seconds": 0.465,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.31,
+   "sha256": "ca7a1dc6597610fe08cf59cb4358da30de4cc26063058860fa68c109bf1e4ed4",
+   "weapon": "seax-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/seax-draw-fast-2.flac",
+   "set": "sword/shing",
+   "seconds": 0.735,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.35,
+   "sha256": "f0ed0841efb28abd6f5dfc73744879f62fd63e25aab879f110b8632301e10dcd",
+   "weapon": "seax-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "sword/shing/seax-draw-fast-3.flac",
+   "set": "sword/shing",
+   "seconds": 0.41,
+   "rate": 192000,
+   "channels": 1,
+   "bits": 24,
+   "peakAt": 0.29,
+   "sha256": "cffb520cdb902b900ee30174815e2f0046f3eb5067081502db805a917b6133f2",
+   "weapon": "seax-draw-fast",
+   "source": {
+    "library": "Medieval Sound Effects (Weapon Textures; Weapon Impacts)",
+    "authors": "Ben Jaszczak & Brian Nelson (Still North Media)",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-mid-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 10.44,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 3.87,
+   "sha256": "4961759c277e992318c9caaeacaab07062f6f29ab3797034913ed41453cebcb2",
+   "weapon": "ak-47",
+   "distance": "mid",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_36P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshots, long burst, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-mid-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 4.03,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "227fad8cde5c4412a8856bdfc2f37e2e232e5f9ed548769bc2a2ac245631c8d5",
+   "weapon": "ak-47",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_31P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, mid distance, front of shooter, forward, back, stereo, last round"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-mid-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 2.035,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "33142b1c97eacb1df735ba1cfe6872c56039fe02f86b222282097078c2d009cb",
+   "weapon": "ak-47",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_31P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, mid distance, front of shooter, forward, back, stereo, last round"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 6.915,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 5.49,
+   "sha256": "8f313918ddaa623cd517d5b8c19bc42a8c344cc0e2c569f634a450591745b17d",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_27P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshots, long burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-short-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 5.525,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 4.47,
+   "sha256": "b3231aea9b464f567187512d566d5293d24270dda3dde51635ef377748ebf984",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "short-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_29P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshots, short burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 2.63,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "69986eb2f463c3fcfbce230811c4cdba15321ed0f185e423237f481858056f92",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_28P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 2.755,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "086f4e34bac6ecf1039c6e7053d928c2ccb574297baccf468d25ecf7fed33cfd",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_28P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-shot3.flac",
+   "set": "gun/automatic",
+   "seconds": 3.125,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "3c229e8e9d0b4b3c9be5c3ae6bb725e5950058dba09a2af659c29af42b2cdfd8",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_28P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ak-47-near-shot4.flac",
+   "set": "gun/automatic",
+   "seconds": 3.285,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "02819eede8c96288f416c2496bd1024367e34c71e87b5979febb363f696d48bc",
+   "weapon": "ak-47",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "C_28P.wav",
+    "description": "AK-47, rifle, fully automatic, semi automatic, machine gun, assault rifle, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-mid-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 2.875,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.65,
+   "sha256": "abd3e34a6c57dc5fea07e30a69aa4910e6d33c49d9a246fe01d1504a2e973114",
+   "weapon": "carl-gustav-m45",
+   "distance": "mid",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_24P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshots, long burst, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-mid-short-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 5.835,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "28fc32418a06fc1db67602f7e5b0e217923ddc859ea1b470b8e08bbd4687f197",
+   "weapon": "carl-gustav-m45",
+   "distance": "mid",
+   "shots": "short-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_22P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshots, short burst, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-mid-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 1.9,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "e2a100f67b67660facf71ef08ecb02ce89ca0f6f050e97eee035142f4f740f27",
+   "weapon": "carl-gustav-m45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_20P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-mid-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 3.0,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "dc23079a37864d5cadd3ed910e29a9fed242b1467ab225cdc5b2d1e9514160f6",
+   "weapon": "carl-gustav-m45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_20P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-mid-shot3.flac",
+   "set": "gun/automatic",
+   "seconds": 1.78,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "46d1f8860c1e4849d5f8f52d247580d177ee58521eec535339b7b6955313253b",
+   "weapon": "carl-gustav-m45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_20P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-near-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 6.89,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 4.71,
+   "sha256": "f960dfbe2693739dc18f314054215ced3ff371a07370cc48d76c233fd348d455",
+   "weapon": "carl-gustav-m45",
+   "distance": "near",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_35P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshots, long burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-near-short-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 8.91,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 7.75,
+   "sha256": "577accd04e817302821019f03fd733c633b344769a3631dd4f55de117a6fe434",
+   "weapon": "carl-gustav-m45",
+   "distance": "near",
+   "shots": "short-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_33P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshots, short burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-near-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 3.18,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "07fda0b45f1bed29611766dcc77a87c7d4294d514621aa6d0e1100d852e6e651",
+   "weapon": "carl-gustav-m45",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_31P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-near-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 3.215,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "da31f91396dbf05f4d6eb0e5104d35b2a521f5dcfc79b2c396c1c8f8edd5335c",
+   "weapon": "carl-gustav-m45",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_31P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/carl-gustav-m45-near-shot3.flac",
+   "set": "gun/automatic",
+   "seconds": 0.785,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "9bf2cfe908a2288f7f0556b51fe8762d0d9a9463722510bd0992857e67fad3e0",
+   "weapon": "carl-gustav-m45",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "G_31P.wav",
+    "description": "Carl Gustav M45, Swedish K, rifle, fully automatic, machine gun, sub machine gun, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-mid-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 2.48,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.19,
+   "sha256": "5c8f244a613398111c59ddb1715e53e95dcddb69fbbc0740572738dc0ae06725",
+   "weapon": "ppsh",
+   "distance": "mid",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_22P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshots, long burst, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-mid-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 4.95,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.25,
+   "sha256": "07eb615c77e0a95673e1f2e2e6c42329928290bd125573c58e007d41cbf6ab4d",
+   "weapon": "ppsh",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_16P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-mid-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 3.785,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "bde2df384826821c91e34b20d6e8a1d3b8962f5ecbc59838e7a93900e5c3a09b",
+   "weapon": "ppsh",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_16P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-mid-shot3.flac",
+   "set": "gun/automatic",
+   "seconds": 3.94,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.07,
+   "sha256": "c0773f8a7dc8458404ec2b1554d06bebd09619689b9356dd8f870bbbcc2cb4e6",
+   "weapon": "ppsh",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_16P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-mid-shot4.flac",
+   "set": "gun/automatic",
+   "seconds": 1.885,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.13,
+   "sha256": "a2a30e92667f2d5e854743282074ada1f700f9727323c9285f71e5e17c4eb878",
+   "weapon": "ppsh",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_16P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-long-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 2.05,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "0f58742adb9272a5f6036a377b59a42259ab5059532ae9b5a7964aea865bc547",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "long-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_34P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshots, long burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-short-burst.flac",
+   "set": "gun/automatic",
+   "seconds": 4.585,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "805f7cc634dc5acec9b9188ea9ab9e09d4560b95fdc1a11116d0446e3710e4b7",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "short-burst",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_32P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshots, short burst, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-shot1.flac",
+   "set": "gun/automatic",
+   "seconds": 3.41,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "78efabd91f1d1442391e70f9456a2fe8d7c57b939df373418d61045f2e023a07",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_30P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-shot2.flac",
+   "set": "gun/automatic",
+   "seconds": 3.845,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b43b474ca562bf5df9e814706795ca3e37b13ea41596797e2c68bebdb3d40bc7",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_30P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-shot3.flac",
+   "set": "gun/automatic",
+   "seconds": 3.17,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "886d0b863672baab6e6c96416cc27bf9b17f653577fae77f7a8709ee9a93cab2",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_30P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-shot4.flac",
+   "set": "gun/automatic",
+   "seconds": 3.66,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b7676d34362845a5e3105dad08a8d1aad17d89194d4666eef04e63a2dab736f3",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_30P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/automatic/ppsh-near-shot5.flac",
+   "set": "gun/automatic",
+   "seconds": 0.625,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "6656ad7f777dfdf0a19e27b9cdbbee685c0c25d81a32fee00fcba2f631b50deb",
+   "weapon": "ppsh",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "P_30P.wav",
+    "description": "PPSh, rifle, fully automatic, machine gun, sub machine gun, 7.62x25 Tokarev, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/1911-45-mid-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 0.975,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "585ed4d3efd0400678bf23b3ffe54d72e92fe82b59fa0177ecd0472fa677f717",
+   "weapon": "1911-45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "A_34P.wav",
+    "description": "1911, handgun, pistol, semi automatic, .45, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/1911-45-mid-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 4.115,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "0de6003618a91fb776d0737a2e4bb172c4f9593ac2172af9efe1f7658114a0f7",
+   "weapon": "1911-45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "A_34P.wav",
+    "description": "1911, handgun, pistol, semi automatic, .45, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/1911-45-mid-shot3.flac",
+   "set": "gun/pistol",
+   "seconds": 3.14,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "3c28b01a5772e513699844fe6573d73618123f49f73f505a4ba9831e62adeb6b",
+   "weapon": "1911-45",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "A_34P.wav",
+    "description": "1911, handgun, pistol, semi automatic, .45, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/1911-45-near-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 4.045,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "9d0966af9250ccf0870cb89bfe3991efe534f4719d50484fda0c024b75d7b049",
+   "weapon": "1911-45",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "A_42P.wav",
+    "description": "1911, handgun, pistol, semi automatic, .45, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/1911-45-near-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 0.95,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "75c765922bb0b2a029888a53d8e4e07b7a6abde06f7092e6f246eaf169482a5a",
+   "weapon": "1911-45",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "A_42P.wav",
+    "description": "1911, handgun, pistol, semi automatic, .45, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/bersa-mid-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 4.355,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "08725c9f35a4937b8f6f4bdd776b82dc2452afc6c23364b70e089595e0ffcde6",
+   "weapon": "bersa",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "F_41P.wav",
+    "description": "Bersa, handgun, pistol, semi automatic, .380, gunshot, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/bersa-mid-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 2.375,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "105a792e11e8d3c994d7affb732e125172c57f79d34ac2faa8c228a6a75f0c92",
+   "weapon": "bersa",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "F_41P.wav",
+    "description": "Bersa, handgun, pistol, semi automatic, .380, gunshot, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/bersa-near-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 4.06,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "337b5ff81b7257eb782e26ddbfd0b8fff03963f80c66703b7dda7a856c823eec",
+   "weapon": "bersa",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "F_47P.wav",
+    "description": "Bersa, handgun, pistol, semi automatic, .380, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/bersa-near-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 1.4,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "69ae0b1c0d46eac97d24315f6c9ba6e4f8e61f697c3aa5a45dab79bdb81c1b8e",
+   "weapon": "bersa",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "F_47P.wav",
+    "description": "Bersa, handgun, pistol, semi automatic, .380, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/ruger-mark-iii-mid-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 3.405,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "ca8af68816df9c29412d02e0d17a263b869959c27780307a95f52b7b348de2d7",
+   "weapon": "ruger-mark-iii",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "R_30P.wav",
+    "description": "Ruger Mark III, handgun, pistol, semi automatic, .22, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/ruger-mark-iii-mid-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 1.595,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "d7693b7c462f980bfdd32819eefe7f7a0e4d89b794ad1085d48d96afaa3afccc",
+   "weapon": "ruger-mark-iii",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "R_30P.wav",
+    "description": "Ruger Mark III, handgun, pistol, semi automatic, .22, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/ruger-mark-iii-near-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 3.99,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "62a7c52290f946cf167300a769fe68723a1b467ff61861eb6d70e26a62f9bfae",
+   "weapon": "ruger-mark-iii",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "R_35P.wav",
+    "description": "Ruger Mark III, handgun, pistol, semi automatic, .22, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/ruger-mark-iii-near-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 1.46,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "0e7784e22d35e204c8398d0d23fa9a80fc8da386cf5606fda773b93b5ec12597",
+   "weapon": "ruger-mark-iii",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "R_35P.wav",
+    "description": "Ruger Mark III, handgun, pistol, semi automatic, .22, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/walther-ppq-mid-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 2.9,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "1260fd8a79cca3c9603e473532efa4ffeab8595401d148d2e176c4f871cb0ffb",
+   "weapon": "walther-ppq",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "X_31P.wav",
+    "description": "Walther PPQ, handgun, pistol, semi automatic, striker, 9mm, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/walther-ppq-mid-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 1.6,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "e2da136a987a902a323aad9fa18039a2ed88ecfc3c7ec83b2f6293d57542f621",
+   "weapon": "walther-ppq",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "X_31P.wav",
+    "description": "Walther PPQ, handgun, pistol, semi automatic, striker, 9mm, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/walther-ppq-near-shot1.flac",
+   "set": "gun/pistol",
+   "seconds": 5.01,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "ad9531c2827f30106b94c3ec923decf79a73745d8667548cc031fb2821b527e7",
+   "weapon": "walther-ppq",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "X_39P.wav",
+    "description": "Walther PPQ, handgun, pistol, semi automatic, striker, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/walther-ppq-near-shot2.flac",
+   "set": "gun/pistol",
+   "seconds": 4.21,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "eddcca1a6a0979d5de41b9e2f2cf55cecaef78aa462236cc927dd2f5873bf44f",
+   "weapon": "walther-ppq",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "X_39P.wav",
+    "description": "Walther PPQ, handgun, pistol, semi automatic, striker, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/pistol/walther-ppq-near-shot3.flac",
+   "set": "gun/pistol",
+   "seconds": 0.61,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "0c3b859009eb8e6300e9a1debb324b4a146b33f742b974783a6f4499999de5ad",
+   "weapon": "walther-ppq",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "X_39P.wav",
+    "description": "Walther PPQ, handgun, pistol, semi automatic, striker, 9mm, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/ruger-single-six-mid-shot1.flac",
+   "set": "gun/revolver",
+   "seconds": 4.295,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "90d06827675515c486b4d28fa83c7d3c37df66a38b3be6da4622e5c70e2a9078",
+   "weapon": "ruger-single-six",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "S_11P.wav",
+    "description": "Ruger Single Six, handgun, pistol, revolver, single action, .22, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/ruger-single-six-mid-shot2.flac",
+   "set": "gun/revolver",
+   "seconds": 2.835,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "443aec29c720c7573cb37f912e0bebb9cd23be8cf94f7dfc837736fbc6e8f280",
+   "weapon": "ruger-single-six",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "S_11P.wav",
+    "description": "Ruger Single Six, handgun, pistol, revolver, single action, .22, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/ruger-single-six-near-shot1.flac",
+   "set": "gun/revolver",
+   "seconds": 4.775,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b9db170fe8df4385a3887784e23d8358cc1bc32096224d9aa5f6752216669a27",
+   "weapon": "ruger-single-six",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "S_14P.wav",
+    "description": "Ruger Single Six, handgun, pistol, revolver, single action, .22, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/ruger-single-six-near-shot2.flac",
+   "set": "gun/revolver",
+   "seconds": 2.005,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "dd99d6c2cca6dbf2077f7d1696e074dec162e890a45fec4db1200c876754a634",
+   "weapon": "ruger-single-six",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "S_14P.wav",
+    "description": "Ruger Single Six, handgun, pistol, revolver, single action, .22, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/smith-wesson-642-mid-shot1.flac",
+   "set": "gun/revolver",
+   "seconds": 4.82,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "bcd9570f38c1973869aff5be4bd7e82e3fbe2a979d779f4ecfa1642478baa015",
+   "weapon": "smith-wesson-642",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "V_22P.wav",
+    "description": "Smith & Wesson 642, handgun, pistol, revolver, double action, .38 Special, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/smith-wesson-642-mid-shot2.flac",
+   "set": "gun/revolver",
+   "seconds": 0.98,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "cb1bffde6310ebbd5a2a3c277e69d6a4ec9f8582002c94479f2b7be66fe9d9cf",
+   "weapon": "smith-wesson-642",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "V_22P.wav",
+    "description": "Smith & Wesson 642, handgun, pistol, revolver, double action, .38 Special, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/smith-wesson-642-mid-shot3.flac",
+   "set": "gun/revolver",
+   "seconds": 1.125,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "c1e2444329169857fef13b35fc5e730762101675ac019d9d74c11dd08e96881a",
+   "weapon": "smith-wesson-642",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "V_22P.wav",
+    "description": "Smith & Wesson 642, handgun, pistol, revolver, double action, .38 Special, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/smith-wesson-642-near-shot1.flac",
+   "set": "gun/revolver",
+   "seconds": 5.395,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "bb0810dbe7d6ff00417e423a76ae38bf1aba23ea034ed3df51c5dfe7076c647a",
+   "weapon": "smith-wesson-642",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "V_27P.wav",
+    "description": "Smith & Wesson 642, handgun, pistol, revolver, double action, .38 Special, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/revolver/smith-wesson-642-near-shot2.flac",
+   "set": "gun/revolver",
+   "seconds": 0.47,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "48bc5670592b083a0260be6f1fd335178869876536abd12d1c10fe92e5d387df",
+   "weapon": "smith-wesson-642",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "V_27P.wav",
+    "description": "Smith & Wesson 642, handgun, pistol, revolver, double action, .38 Special, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/ar-15-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.35,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "6233ce006537b252d56a8111e2ae775b4b8ac6dd8887f1c53ab808d6102da33c",
+   "weapon": "ar-15",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "D_24P.wav",
+    "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/ar-15-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 2.12,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "4d1ef376baf3588004be2d690ac6827f806a52c462ee510c38e89cc4449dd17d",
+   "weapon": "ar-15",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "D_24P.wav",
+    "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/ar-15-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 4.93,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "40b3ec06ec38b556c9f374a2295e8c10eb96e2265c61c9b038a9a4dae0dfe7a8",
+   "weapon": "ar-15",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "D_32P.wav",
+    "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/ar-15-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 0.81,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b09f23eced53180bbca1f3fd1706247eb6313230ee817f435a3184381c60db9a",
+   "weapon": "ar-15",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "D_32P.wav",
+    "description": "AR-15, M4, rifle, carbine, semi automatic, assault rifle, .223, 5.56x45, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/arisaka-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 4.105,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "e396380a13bfc639d22137d0b7a321342b989dcd01cce8c40b0f7eb12abd114b",
+   "weapon": "arisaka",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "E_18P.wav",
+    "description": "Arisaka, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/arisaka-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 2.05,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "ea94b01d9be5bbcad3c80f7312e1d69681b3b8cbff965e234bd4969cf835b40a",
+   "weapon": "arisaka",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "E_18P.wav",
+    "description": "Arisaka, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/arisaka-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.495,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "7c12174029f6fdd0fcc6a66a693b32894d86d366f650cc3c44994137fcb977ff",
+   "weapon": "arisaka",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "E_25P.wav",
+    "description": "Arisaka, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/arisaka-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 1.015,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "8ca1256f6ee8ecca23eb59091dc8183f98f6555aca6655640e007c27d7c7b03e",
+   "weapon": "arisaka",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "E_25P.wav",
+    "description": "Arisaka, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/marlin-336-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 6.23,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "ec718e18e2259256abf503fb2a6e002c356111d6a196ac540145e09ec2befcc7",
+   "weapon": "marlin-336",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "I_17P.wav",
+    "description": "Marlin 336, rifle, carbine, lever action, .30-30, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/marlin-336-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 3.675,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "52b25a7f2ff9949108687b424e9a4d2f90e8b334d1b4f701beb3fe5a79e97e1c",
+   "weapon": "marlin-336",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "I_17P.wav",
+    "description": "Marlin 336, rifle, carbine, lever action, .30-30, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/marlin-336-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 4.695,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "a090b3db7329af1f06ee378d79aa8abff9e8823709be34aef7541e2699c39fa7",
+   "weapon": "marlin-336",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "I_22P.wav",
+    "description": "Marlin 336, rifle, carbine, lever action, .30-30, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/marlin-336-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 0.47,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "5e6dca0e06eb05440a02a74116fb31250eaf39371130896de74461056881631d",
+   "weapon": "marlin-336",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "I_22P.wav",
+    "description": "Marlin 336, rifle, carbine, lever action, .30-30, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/model-1894-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.755,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "70837e72ba49ee4f8e529db1b41c258e180a5f6f1a4db3968d9315a478fdc003",
+   "weapon": "model-1894",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "L_17P.wav",
+    "description": "Winchester, Model 1894, rifle, lever action, .32 Winchester Special, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/model-1894-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 1.685,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "aaebe4c773e4d491646b6018dfb171cbe4a663460b44564b41e1c5d72349aafa",
+   "weapon": "model-1894",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "L_17P.wav",
+    "description": "Winchester, Model 1894, rifle, lever action, .32 Winchester Special, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/model-1894-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.535,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "4ebb65f29cf15b2380b6e184c11bf72d9af09d926feef32aa7af9e8062476a1b",
+   "weapon": "model-1894",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "L_23P.wav",
+    "description": "Winchester, Model 1894, rifle, lever action, .32 Winchester Special, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/model-1894-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 0.865,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "32f42ee8ce13ffca7fc06b2b04f17469096202e92869da335af76f6ec6a9ade9",
+   "weapon": "model-1894",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "L_23P.wav",
+    "description": "Winchester, Model 1894, rifle, lever action, .32 Winchester Special, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 4.95,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "c60a0fd78c2a05403e855a10f3fe2888f6512c16d262ccfc83922054fc2b7bd9",
+   "weapon": "mosin-nagant",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_26P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 4.63,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "881cd18b04c50c67614d169287737982c572faf2b6ad6e9c362862145ed8664a",
+   "weapon": "mosin-nagant",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_26P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-mid-shot3.flac",
+   "set": "gun/rifle",
+   "seconds": 2.11,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "399c808ec2670494ffd196ac1286f876c4aaa96831726a4cb9b97f41be5bc552",
+   "weapon": "mosin-nagant",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_26P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.97,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "c1aab1f79a0d2b72f6d53be37a90318f177d25200027dd08f68eff532b081ca5",
+   "weapon": "mosin-nagant",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_21P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 4.13,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "ae27394f27fb589cdf93871d8cff4caa01bb3b14967d1b3fc2f705429dabcc58",
+   "weapon": "mosin-nagant",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_21P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-near-shot3.flac",
+   "set": "gun/rifle",
+   "seconds": 4.97,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "859a8279f07b825c004dce44aec677951152d8e1408545f1eeb666195cfa92ca",
+   "weapon": "mosin-nagant",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_21P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/mosin-nagant-near-shot4.flac",
+   "set": "gun/rifle",
+   "seconds": 0.45,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "764641b7bd03ba2b32449f9d7172b2d2fdb503071710c769a4355bf04cce4b52",
+   "weapon": "mosin-nagant",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "M_21P.wav",
+    "description": "Mosin Nagant, rifle, bolt action, 7.62x54, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/savage-10-300blk-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.38,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "9b18c4e17a3baca985373be2949f02802ce2079b02008e47e496c9bc223e1ad4",
+   "weapon": "savage-10-300blk",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "T_17P.wav",
+    "description": "Savage Model 10, rifle, bolt action, .300 AAC Blackout, 7.62x35, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/savage-10-300blk-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 1.595,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "66d46d54fd1a98af40a05450e833ac3056299afef98e89a6a775dbd6aad963ea",
+   "weapon": "savage-10-300blk",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "T_17P.wav",
+    "description": "Savage Model 10, rifle, bolt action, .300 AAC Blackout, 7.62x35, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/savage-10-300blk-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.305,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "163296eeed643fc8eb66115e582249c5321fc11e7a22abe8354ed7ea9b0dc4ec",
+   "weapon": "savage-10-300blk",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "T_27P.wav",
+    "description": "Savage Model 10, rifle, bolt action, .300 AAC Blackout, 7.62x35, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/savage-10-300blk-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 0.665,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "5703de122151f9b83af42290653d9a2ba81c14a204b309271df7c8fead4f8664",
+   "weapon": "savage-10-300blk",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "T_27P.wav",
+    "description": "Savage Model 10, rifle, bolt action, .300 AAC Blackout, 7.62x35, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 5.39,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "500331e0907558d76ca48c6757d4a4b4b6f85bf31408a1b33f823919331d864d",
+   "weapon": "sks",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_19P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 4.76,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "95c7872b59cd2440096f708884f7a505102f92de1fd608fed5cc61bb3c752ecc",
+   "weapon": "sks",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_19P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-mid-shot3.flac",
+   "set": "gun/rifle",
+   "seconds": 1.945,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "d61a70670a759b23af1ca087af955c29d161ef07dc3a6f95247c8699824018af",
+   "weapon": "sks",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_19P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 3.165,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "c719b755d57ccdc739a6719d2bf9e52e80992813e9e16646c1585b0cfd81b70b",
+   "weapon": "sks",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_14P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 3.445,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "3dcf588c515df02552319fe0f3319db1074a24e5d624bdeab822c7323fd746a0",
+   "weapon": "sks",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_14P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-near-shot3.flac",
+   "set": "gun/rifle",
+   "seconds": 3.07,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b88c5438da026fb71444411520a9204eca08ac73aa115b5ea42fcbdfbfbf07de",
+   "weapon": "sks",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_14P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-near-shot4.flac",
+   "set": "gun/rifle",
+   "seconds": 3.475,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "0cd81ae947d7dd6d418cbbf272217e9c650cfcfbd3f40315815a1f5ffee9c56e",
+   "weapon": "sks",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_14P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/sks-near-shot5.flac",
+   "set": "gun/rifle",
+   "seconds": 0.785,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "577f907db2dc87adfdeab23b564651846f1c95a7e38b8e7519ca272ddb112a12",
+   "weapon": "sks",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "U_14P.wav",
+    "description": "Norinco SKS, rifle, carbine, semi automatic, 7.62x39, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/springfield-1917-3006-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 5.355,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "6690371b5f076a2aa9900df7dccfbffc75c772856057379999973f81f4117e87",
+   "weapon": "springfield-1917-3006",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "B_16P.wav",
+    "description": "Springfield 1917, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/springfield-1917-3006-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 3.835,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.05,
+   "sha256": "f2c4862befae2235f8e36cf87e166002c10e7eb470f93976b8fe19916c3ce2fd",
+   "weapon": "springfield-1917-3006",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "B_16P.wav",
+    "description": "Springfield 1917, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/springfield-1917-3006-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 5.41,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "4547315693b4cfc8262c983b0274d1aef6874a02758f4b85e8d02599091fd22e",
+   "weapon": "springfield-1917-3006",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "B_24P.wav",
+    "description": "Springfield 1917, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/springfield-1917-3006-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 1.145,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "9d207d0abe63043a3524774b675ace674bef8a7c9168911acc914e15261a1340",
+   "weapon": "springfield-1917-3006",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "B_24P.wav",
+    "description": "Springfield 1917, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/tikka-mid-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 4.61,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "314341a0b0da2fd33475f6db73d07c402a5040d1827f1542d63cd9d8215e3ace",
+   "weapon": "tikka",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "W_24P.wav",
+    "description": "Tikka Model T3, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/tikka-mid-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 3.865,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "121d6fd281bc9cffe81aca4b8f5702356ca3232c9af19a0bbb3ff588d0f03909",
+   "weapon": "tikka",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "W_24P.wav",
+    "description": "Tikka Model T3, rifle, bolt action, .30-06, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/tikka-near-shot1.flac",
+   "set": "gun/rifle",
+   "seconds": 5.07,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "be1b85a8406cd3582d7c4ed7dc62aa1bf538ae46465f2ae3b74c45f03045ccc3",
+   "weapon": "tikka",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "W_29P.wav",
+    "description": "Tikka Model T3, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/rifle/tikka-near-shot2.flac",
+   "set": "gun/rifle",
+   "seconds": 1.015,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.03,
+   "sha256": "2824b8332a2a9efddfbdab8fbf3aab1d4f7b9accb366a93e46a65b1c1da7dbab",
+   "weapon": "tikka",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "W_29P.wav",
+    "description": "Tikka Model T3, rifle, bolt action, .30-06, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/charles-daly-12ga-mid-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.5,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "09859192f33ffe8f049f99b987f8f7ffa98127edf27ce5853025913d11a30d7e",
+   "weapon": "charles-daly-12ga",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "H_16P.wav",
+    "description": "Charles Daly, CD, FTAW, shotgun, pump action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/charles-daly-12ga-mid-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.12,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "bbb8747b06be9d1de9058dc92477507dc167b67e042a0abd7b9d5fea2e0d1b21",
+   "weapon": "charles-daly-12ga",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "H_16P.wav",
+    "description": "Charles Daly, CD, FTAW, shotgun, pump action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/charles-daly-12ga-near-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 2.6,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "3e160ebe7ded332e2fffb2ba1672969ff52070c038b724d13b722204ba6bd2ba",
+   "weapon": "charles-daly-12ga",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "H_21P.wav",
+    "description": "Charles Daly, CD, FTAW, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/charles-daly-12ga-near-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 0.81,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "805c11a1d8988a6a966a14ef23cfc9879d7650bacfe3c4b3b3821cf88ae275da",
+   "weapon": "charles-daly-12ga",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "H_21P.wav",
+    "description": "Charles Daly, CD, FTAW, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/model-12-mid-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 6.135,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "e200e8d99e80ccf60157bac818e26dfbbbad94e2aabb89ecb35674d30b90af49",
+   "weapon": "model-12",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "K_17P.wav",
+    "description": "Winchester, Model 12, shotgun, pump action, 12 gauge, gunshot,  mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/model-12-mid-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 1.935,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "c15d4130ac16115565db40a363c284d1dd0f29eb436a4033e75b367ee5eb7a40",
+   "weapon": "model-12",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "K_17P.wav",
+    "description": "Winchester, Model 12, shotgun, pump action, 12 gauge, gunshot,  mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/model-12-near-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 6.59,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b898a87abf685b73e78bafa272d052c58ec9167fa11148ada572d6a5866e90d4",
+   "weapon": "model-12",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "K_22P.wav",
+    "description": "Winchester, Model 12, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/model-12-near-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 1.335,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "a1c2928ea4eafd016ee3e9df0915b60afaadd99291e7af0aa18f8c23fc40c879",
+   "weapon": "model-12",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "K_22P.wav",
+    "description": "Winchester, Model 12, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/mossberg-mid-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.775,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b3e92c0c6c35f5d529288d2674341226bfb8df55b1720ac77f880ed9472777dc",
+   "weapon": "mossberg",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "N_26P.wav",
+    "description": "Mossberg, Model 190, shotgun, bolt action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/mossberg-mid-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.365,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "b1c0f93ccdef98040e28edb7db6a48d542467ba9f7ff025c0c80dbaa01c6746b",
+   "weapon": "mossberg",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "N_26P.wav",
+    "description": "Mossberg, Model 190, shotgun, bolt action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/mossberg-mid-shot3.flac",
+   "set": "gun/shotgun",
+   "seconds": 2.6,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "4a2e2570c8445bd5d077d7b461f7c3aa9d614d88beae39ce80c44bdbdf12e6ae",
+   "weapon": "mossberg",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "N_26P.wav",
+    "description": "Mossberg, Model 190, shotgun, bolt action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/mossberg-near-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.25,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "1040c4aa107cf52f8c007c192a7a4eee68892e689c5dfa4d1501f15324be6204",
+   "weapon": "mossberg",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "N_30P.wav",
+    "description": "Mossberg, Model 190, shotgun, bolt action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/mossberg-near-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 1.145,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "45947da18c537a1ace5a4cfd4a44adf803eb15a6c67b36015a8fe2c92ccc4e60",
+   "weapon": "mossberg",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "N_30P.wav",
+    "description": "Mossberg, Model 190, shotgun, bolt action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/nova-mid-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.005,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "ed35317ee646267914c35b5afd821a7889df0e9ec90b24e102aa4d39643f4073",
+   "weapon": "nova",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "O_17P.wav",
+    "description": "Benelli, Nova, shotgun, pump action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/nova-mid-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 2.13,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "e9b5fdb194ba6d91880eebcc1f334a8f9b52c167daf6ee51fbb8310257dcf39b",
+   "weapon": "nova",
+   "distance": "mid",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "O_17P.wav",
+    "description": "Benelli, Nova, shotgun, pump action, 12 gauge, gunshot, mid distance, front of shooter, forward, back, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/nova-near-shot1.flac",
+   "set": "gun/shotgun",
+   "seconds": 3.025,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "51886bf2dfa722fdf74e1607c24f6befa343744d093ee6e6e3d1271eb27ae16e",
+   "weapon": "nova",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "O_21P.wav",
+    "description": "Benelli, Nova, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  },
+  {
+   "path": "gun/shotgun/nova-near-shot2.flac",
+   "set": "gun/shotgun",
+   "seconds": 1.145,
+   "rate": 96000,
+   "channels": 2,
+   "bits": 24,
+   "peakAt": 0.01,
+   "sha256": "da7d2918ea408a409e1b01b9e2fb1dfa37923f048a70c740438055d9b2261241",
+   "weapon": "nova",
+   "distance": "near",
+   "shots": "single",
+   "source": {
+    "library": "The Free Firearm Sound Library (Prepared)",
+    "authors": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+    "license": "CC0 1.0",
+    "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+    "original_file": "O_21P.wav",
+    "description": "Benelli, Nova, shotgun, pump action, 12 gauge, gunshot, near distance, front of shooter, left, right, stereo"
+   }
+  }
+ ]
+}
